@@ -15,9 +15,9 @@ namespace gen13
         {
             double minValue = 10;
             double maxValue = 100;
-            int argsCount = 5;
-            int populationCount = 100;
-            int generationCount = 200;
+            int argsCount = 6;
+            int populationCount = 200;
+            int generationCount = 250;
             int runs = 2;
 
 
@@ -26,7 +26,7 @@ namespace gen13
                 fitness: new MySimpleFitness(),
                 crossingover: new CrossingoverOne(),
                 selection: new TopSelection(),
-                mutation: new MutationOne()
+                mutation: new MutationTwo()
             );
             evolution.InitPopulation(populationCount, generationCount);
             evolution.Run(runs);

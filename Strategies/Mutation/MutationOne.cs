@@ -20,11 +20,8 @@ namespace gen13.Strategies.Mutation
             {
                 if (rand.NextDouble() < mutationRate)
                 {
-                    //Console.WriteLine($"u {gene.GetValue()}");
                     var tmpgene = gene.GetValue() + (rand.NextDouble() - 0.5) * 2 * mutationPower;
-                    //Console.WriteLine($"d {tmpgene}");
                     tmpgene = Math.Clamp(tmpgene, BitCodec.GetMin(), BitCodec.GetMax());
-                    //Console.WriteLine($"a {tmpgene}");
                     gene.SetValue(tmpgene);
                 }
             }
